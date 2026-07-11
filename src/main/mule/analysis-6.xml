@@ -9,6 +9,7 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	</http:listener-config>
 	<flow name="analysis-6Flow" doc:id="46a742ce-9281-4ef1-91bf-6c62f6a9d0f5" >
 		<http:listener doc:name="Listener" doc:id="19629649-d9f5-47b5-86ca-e19c554b5d31" config-ref="HTTP_Listener_config" path="/api"/>
-		<logger level="INFO" doc:name="Logger" doc:id="67a56b96-822c-4526-b63d-abebe5aa8212" message='"analysis-6: vesion -v1"'/>
+		<logger level="INFO" doc:name="Logger" doc:id="67a56b96-822c-4526-b63d-abebe5aa8212" message='"analysis-6: vesion -v2"'/>
+		<logger level="INFO" doc:name="Logger" doc:id="81d57ed4-51f9-4fe0-a4c9-21d8d0b57407" message="completed"/>
 	</flow>
 </mule>
