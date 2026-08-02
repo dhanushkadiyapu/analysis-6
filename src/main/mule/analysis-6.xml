@@ -11,14 +11,16 @@ http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/
 	<flow name="analysis-6Flow" doc:id="46a742ce-9281-4ef1-91bf-6c62f6a9d0f5" >
 		<http:listener doc:name="Listener" doc:id="19629649-d9f5-47b5-86ca-e19c554b5d31" config-ref="HTTP_Listener_config" path="/api"/>
 		<logger level="INFO" doc:name="Logger" doc:id="67a56b96-822c-4526-b63d-abebe5aa8212" message='"analysis-6.1"'/>
+		<logger level="INFO" doc:name="Logger" doc:id="0e8c38e4-0be5-4b7b-91a9-4e7c57235275" message="#[payload]"/>
 		<ee:transform doc:name="Transform Message" doc:id="75e8e02f-50b4-4a59-8172-c0abc3977457" >
 			<ee:message >
 				<ee:set-payload ><![CDATA[%dw 2.0
-output application/xml
+output application/json
 ---
 payload]]></ee:set-payload>
 			</ee:message>
 		</ee:transform>
+		<logger level="INFO" doc:name="Logger" doc:id="84adaf2d-d5fe-4814-bad2-d1264d9cdd2b" message="#[payload]"/>
 		<logger level="INFO" doc:name="Logger" doc:id="81d57ed4-51f9-4fe0-a4c9-21d8d0b57407" message="completed"/>
 	</flow>
 </mule>
